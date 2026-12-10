@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prayer times · UDYF</title>
+    <meta name="description" content="News, prayer times and community support for Udathalawinna, all in one place.">
+    <meta name="theme-color" content="#060b13">
+    <script>
+        // Pick the colour theme before the page draws: the visitor's saved choice, else the device setting.
+        (() => {
+            let theme = null;
+            try { theme = localStorage.getItem('theme'); } catch (e) {}
+            if (theme !== 'light' && theme !== 'dark') {
+                theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            }
+            document.documentElement.dataset.theme = theme;
+            document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f3f6fa' : '#060b13';
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+
+</head>
+<body class="lang-en"><div style="position:relative;z-index:60;background:#f59e0b;color:#1c0f02;text-align:center;font:600 13px/1.4 system-ui,sans-serif;padding:7px 12px">Preview v1 (10 Dec 2026) · sample content · forms do not send</div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    
+    
+    <header class="topbar">
+        <div class="wrap topbar__inner">
+            <a class="brand" href="../" title="Home" >
+                <span class="brand__mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+</span>
+                <span class="brand__text">
+                    <strong>UDYF <span class="brand__dot" aria-hidden="true"></span></strong>
+                    <small>Udathalawinna Youth Federation</small>
+                </span>
+            </a>
+
+            <nav class="nav" aria-label="Main">
+                                    <a href="../" class="" >Home</a>
+                                    <a href="../announcements/" class="" >Announcements</a>
+                                    <a href="../news/" class="" >News</a>
+                                    <a href="./" class="is-active"  aria-current="page" >Prayer times</a>
+                                    <a href="../study/" class="" >Study</a>
+                                    <a href="../questions/" class="" >Q&amp;A</a>
+                                    <a href="../learn/" class="" >Learn</a>
+                            </nav>
+
+            <div class="topbar__end">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <a href="" class="is-active" lang="en">EN</a>
+                    <a href="../ta/prayer-times/" class="" lang="ta">தமிழ்</a>
+                </div>
+                <button class="theme-toggle" type="button" aria-label="Switch light or dark mode" title="Light / dark mode">
+                    <span class="theme-toggle__light"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+</span>
+                    <span class="theme-toggle__dark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+</span>
+                </button>
+                <div class="account">
+                                            <a href="../login/" aria-label="Log in" class=""><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/></svg>
+<span class="account__label">Log in</span></a>
+                                    </div>
+                            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        
+            <section class="page-head">
+        <div class="wrap">
+            <h1>Today&#039;s prayer times</h1>
+            <p class="lead">Times for Udathalawinna. Iqamah (jamaat) times are set by the mosque committee.</p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="wrap narrow stack">
+            <section class="prayer-card" id="prayer-times">
+    <header class="prayer-card__head">
+        <div class="prayer-card__title">
+            <span class="icon-tile icon-tile--solid"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+</span>
+            <div>
+                <h2>Today&#039;s prayer times</h2>
+                <p>Thursday, 10 Dec 2026</p>
+            </div>
+        </div>
+            </header>
+
+            <p class="muted">Today&#039;s times have not been added yet.</p>
+    </section>
+
+                    </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__grid">
+            <div class="footer__about">
+                <a class="brand" href="../">
+                    <span class="brand__mark brand__mark--sm"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+</span>
+                    <span class="brand__text"><strong>UDYF</strong></span>
+                </a>
+                <p>Udathalawinna Youth Federation · Run by volunteers of the Udathalawinna Youth Federation.</p>
+            </div>
+            <div>
+                <h2 class="footer__title">Quick links</h2>
+                <ul class="footer__links">
+                                            <li><a href="../">Home</a></li>
+                                            <li><a href="../announcements/">Announcements</a></li>
+                                            <li><a href="../news/">News</a></li>
+                                            <li><a href="./">Prayer times</a></li>
+                                            <li><a href="../study/">Study</a></li>
+                                            <li><a href="../questions/">Q&amp;A</a></li>
+                                            <li><a href="../learn/">Learn</a></li>
+                                    </ul>
+            </div>
+            <div>
+                <h2 class="footer__title">Services</h2>
+                <ul class="footer__links">
+                                                                                    <li><a href="../register/">Become a member</a></li>
+                        <li><a href="../login/">Member login</a></li>
+                                    </ul>
+            </div>
+        </div>
+        <div class="wrap footer__bottom">
+            <p>&copy; 2026 Udathalawinna Youth Federation. All rights reserved.</p>
+        </div>
+    </footer>
+
+            <nav class="bottom-nav" aria-label="Quick links">
+                            <a href="../" class="" >
+                    <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+<span>Home</span>
+                </a>
+                            <a href="./" class="is-active"  aria-current="page" >
+                    <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+<span>Prayer</span>
+                </a>
+                            <a href="../learn/" class="" >
+                    <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+<span>Learn</span>
+                </a>
+                            <a href="../news/" class="" >
+                    <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+<span>News</span>
+                </a>
+                    </nav>
+    
+    <script>
+        // Light / dark switch. The choice is remembered in this browser only.
+        document.querySelector('.theme-toggle').addEventListener('click', () => {
+            const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+            document.documentElement.dataset.theme = theme;
+            document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f3f6fa' : '#060b13';
+            try { localStorage.setItem('theme', theme); } catch (e) {}
+        });
+    </script>
+    <script>document.querySelectorAll("form").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();alert("Preview only: this form does not send anything.");}));</script></body>
+</html>
